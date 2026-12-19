@@ -1741,3 +1741,6 @@ img::-moz-selection {
 .knowledge-text > ul:last-child > li {
   margin-bottom: 8px;
 }
+.language-text p:has(> a:first-child + br) {
+  margin: 14px 0;
+}
