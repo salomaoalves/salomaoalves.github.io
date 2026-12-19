@@ -1,13 +1,12 @@
 ## Spoken languages
 
-- **Portuguese**: native
-- **English**: professional working proficiency
-
-<!-- TODO(Salomao): add Spanish here with your level if you want it listed (the Languages repo has Spanish study notes, but the site does not state a level). -->
+- **Portuguese:** native
+- **English:** professional working (B2)
+- **Spanish:** basic
 
 ## Programming languages
 
-At work I have mostly used **ECL**, **Python** and **SQL**. The rest of this page describes my [Languages repo on GitHub](https://github.com/salomaoalves/Languages), where I keep study notes on the programming languages I have learned or explored.
+I work mainly with **Python**, **SQL** and **ECL**, and I am familiar with **R**. The rest of this page describes my [Languages repo on GitHub](https://github.com/salomaoalves/Languages), where I keep study notes on the programming languages I have learned or explored.
 
 The repo is a work in progress, and some files go deeper than others, depending on the goal of the study. Languages with their own folder (Julia, Python and R) have the most detailed notes.
 
