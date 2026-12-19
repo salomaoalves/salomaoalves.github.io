@@ -8,7 +8,7 @@ Data professional with 4.5 years at **LexisNexis Risk Solutions** building ETL p
 
 ## Experience
 
-**Software Engineer I – Real-time data APIs (Roxie team)** · LexisNexis Risk Solutions · Apr 2023 – Jan 2026\
+**Software Engineer I – Roxie Team** · LexisNexis Risk Solutions · Apr 2023 – Jan 2026\
 Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud and credit risk, and built data quality dashboards. [Read more →]({% post_url 2026-01-01-lexisnexis %})
 
 **Data Engineer I – Thor ETL pipeline** · LexisNexis Risk Solutions · Jun 2021 – Mar 2023\
