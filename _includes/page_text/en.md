@@ -1,6 +1,6 @@
 ## Summary
 
-**Data Engineer | Data Analyst | Data Scientist** · Brazil (Remote, UTC-3)
+**Data Engineer \| Data Analyst \| Data Scientist** · Brazil (Remote, UTC-3)
 
 Data professional with 4.5 years at **LexisNexis Risk Solutions** building ETL pipelines, data quality monitoring and real-time data APIs for identity, fraud and credit risk on HPCC Systems (a big-data platform similar to Hadoop/Spark). Background in data science and analytics (ML, NLP, statistics, dashboards) with Python, AWS and GCP. Seeking remote roles in data engineering, analytics or data science.
 
