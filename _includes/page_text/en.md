@@ -32,7 +32,7 @@ I grew up in Unaí, a small city in Minas Gerais, Brazil, and moved to Uberlând
 ## Education & Certifications
 
 - **B.Sc. in Computer Science**, Federal University of Uberlândia (UFU), Brazil · Mar 2017 – Jul 2021
-- **Extension Course, Statistics and Optimization for Data Science and Operations Research**, São Paulo University (USP-ICMC) · 2025
+- **Extension Course, Statistics and Optimization for Data Science and Operations Research**, University of São Paulo (USP-ICMC) · 2025
 - **Certifications:** Mathematics for Machine Learning; Statistical Analysis for Data Science I & II; Neo4j Fundamentals; Neo4j Graph Data Science Fundamentals.
 
 ## Skills
