@@ -47,5 +47,5 @@ You can find my projects on the [home page]({{ '/' | prepend: site.baseurl }}) a
 ## Spoken languages
 
 - **Portuguese:** native
-- **English:** professional working (B2)
+- **English:** professional working proficiency
 - **Spanish:** basic

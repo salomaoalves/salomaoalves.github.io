@@ -1,7 +1,7 @@
 ## Spoken languages
 
 - **Portuguese:** native
-- **English:** professional working (B2)
+- **English:** professional working proficiency
 - **Spanish:** basic
 
 ## Programming languages
