@@ -6,7 +6,11 @@
 
 ## Programming languages
 
-I work mainly with **Python**, **SQL** and **ECL** (the language of HPCC Systems), and I am familiar with **R**. The rest of this page is a guide to my [Languages repo on GitHub](https://github.com/salomaoalves/Languages), where I keep study notes on the programming languages I have learned or explored.
+I work mainly with **Python**, **SQL** and **ECL** (the language of HPCC Systems), and I am familiar with **R**.
+
+## Study notes
+
+The rest of this page is a guide to my [Languages repo on GitHub](https://github.com/salomaoalves/Languages), where I keep study notes on the programming languages I have learned or explored.
 
 The repo is a work in progress, and some notes go deeper than others depending on the goal of the study. Julia, Python and R have their own folders and the most detailed notes.
 
