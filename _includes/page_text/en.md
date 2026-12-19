@@ -62,6 +62,10 @@ More details in [Automating Guest Messaging + AI FAQ Bot]({% post_url 2026-06-01
 
 You can find my projects on the [home page]({{ '/' | prepend: site.baseurl }}) and my study notes in [**Knowledge**]({{ '/knowledge/' | prepend: site.baseurl }}) and [**Languages**]({{ '/prog_lang/' | prepend: site.baseurl }}).
 
+## Background
+
+I grew up in Unaí, a small city in Minas Gerais, Brazil, and moved to Uberlândia at 15 for high school. There I took a short programming course at UFU, the university where I later studied Computer Science. In college I joined PET, a research and extracurricular program, where I taught computing to younger students and did research in bioinformatics. I have always been curious about how things work, and I love math, which is what drew me to data.
+
 ## Spoken languages
 
 - **Portuguese:** native
