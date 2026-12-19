@@ -8,7 +8,7 @@ Data professional with 4.5 years at **LexisNexis Risk Solutions** building ETL p
 
 ## Experience
 
-**Software Engineer I – Real-time data APIs (Roxie team)** · LexisNexis Risk Solutions · Apr 2023 – Jan 2026\
+**Software Engineer I – Roxie Team** · LexisNexis Risk Solutions · Apr 2023 – Jan 2026\
 Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud and credit risk, and built data quality dashboards. [Read more →]({% post_url 2026-01-01-lexisnexis %})
 
 **Data Engineer I – Thor ETL pipeline** · LexisNexis Risk Solutions · Jun 2021 – Mar 2023\
@@ -32,7 +32,7 @@ I grew up in Unaí, a small city in Minas Gerais, Brazil, and moved to Uberlând
 ## Education & Certifications
 
 - **B.Sc. in Computer Science**, Federal University of Uberlândia (UFU), Brazil · Mar 2017 – Jul 2021
-- **Extension Course, Statistics and Optimization for Data Science and Operations Research**, USP (ICMC) · 2025
+- **Extension Course, Statistics and Optimization for Data Science and Operations Research**, University of São Paulo (USP-ICMC) · 2025
 - **Certifications:** Mathematics for Machine Learning; Statistical Analysis for Data Science I & II; Neo4j Fundamentals; Neo4j Graph Data Science Fundamentals.
 
 ## Skills
