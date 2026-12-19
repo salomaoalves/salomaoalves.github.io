@@ -14,7 +14,7 @@ Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud
 **Data Engineer I – Thor ETL pipeline** · LexisNexis Risk Solutions · Jun 2021 – Mar 2023\
 Extended an ETL pipeline processing millions of records, onboarding ~7 data sources. [Read more →]({% post_url 2026-01-01-lexisnexis %})
 
-**Data Scientist Intern** · NEPPO · Nov 2020 – Mar 2021\
+**Data Scientist Intern** · Neppo Tecnologia da Informação · Nov 2020 – Mar 2021\
 Analyzed large datasets with Python on AWS.
 
 **Data Intern** · Lampejjo · Jun 2020 – Nov 2020\
