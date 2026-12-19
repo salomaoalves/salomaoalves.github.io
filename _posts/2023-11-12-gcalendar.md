@@ -4,12 +4,7 @@ title:        "Google Calendar Analytics"
 author:       "Salomao Alves"
 header-style: text
 catalog:      true
-tags:
-    - Python
-    - API
-    - DataVisualization
-    - Plotly
-    - Plotly Offline
+tags: [Python, DataAnalysis, DataVisualization, APIs]
 redirect_from:
     - /2023/11/12/gcalender/   # old URL (typo), kept working via jekyll-redirect-from
 ---

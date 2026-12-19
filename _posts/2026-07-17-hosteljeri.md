@@ -4,7 +4,7 @@ title: "Automating Guest Messaging + AI FAQ Bot"
 subtitle: "Beds24, Make.com, Z-API and GPT-4o mini for a real hostel"
 date: 2026-07-17
 header-style: text   # img/raiz-kite-architecture.png does not exist in the repo; add the image and switch back to `header-img` if wanted
-tags: [Automation, DataPipeline, LLM, API, Make, Z-API]
+tags: [Automation, DataEngineering, LLM, APIs]
 ---
 
 > A hostel in Jericoacoara (Brazil) was sending every check-in and check-out message by hand on WhatsApp and answering the same guest questions dozens of times a day. During an on-site work-trade, I designed and shipped an event-driven automation, then built an AI FAQ bot on top of it.

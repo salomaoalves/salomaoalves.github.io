@@ -4,11 +4,7 @@ title:        "Wikipedia Graph Analysis"
 author:       "Salomao Alves"
 header-style: text
 catalog:      true
-tags:
-    - Python
-    - Neo4J
-    - Cypher
-    - WebScraping
+tags: [Python, WebScraping, Neo4j, DataAnalysis]
 ---
 
 > I wanted to test the Neo4J database, so I found a graph project. Basically, if you click on the first link of a Wikipedia page (following a few rules) and keep doing that, you will probably end up on the Philosophy page or in a loop.
