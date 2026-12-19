@@ -59,3 +59,25 @@
     }
   }
 }
+
+// Wider sidebar on desktop (more room for tags per line);
+// the post list shifts slightly left so the row still fits.
+@media (min-width: 992px) {
+  .postlist-container.with-sidebar {
+    margin-left: 3.33333333%;
+  }
+  .sidebar-container.with-sidebar {
+    width: 29.9%;
+    padding-right: 15px;
+  }
+}
+// Center the avatar, short text and contact icons (sizes unchanged)
+.sidebar-container .short-about {
+  text-align: center;
+  img {
+    width: 175px; // same size as before the sidebar got wider
+    max-width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
