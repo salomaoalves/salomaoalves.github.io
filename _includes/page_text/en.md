@@ -12,7 +12,7 @@ Data professional with 4+ years at **LexisNexis Risk Solutions** building ETL pi
 Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud and credit risk, and built data quality dashboards. [Read more →]({% post_url 2026-01-01-lexisnexis %})
 
 **Data Engineer I – Thor ETL pipeline** · LexisNexis Risk Solutions · Jun 2021 – Mar 2023\
-Extended an ETL pipeline processing hundreds of thousands of records, onboarding ~7 data sources. [Read more →]({% post_url 2026-01-01-lexisnexis %})
+Extended an ETL pipeline processing millions of records, onboarding ~7 data sources. [Read more →]({% post_url 2026-01-01-lexisnexis %})
 
 **Data Scientist Intern** · NEPPO · Nov 2020 – Mar 2021\
 Analyzed large datasets with Python on AWS.

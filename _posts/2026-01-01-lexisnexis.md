@@ -29,7 +29,7 @@ OUTPUT(latest);
 
 I worked on an ETL pipeline running on Thor that ingests, cleans and standardizes raw data so it can be used by downstream products.
 
-- **Extended the pipeline**, which processes hundreds of thousands of records, by onboarding ~7 data sources and building ~20 tables and ~10 keys used by Roxie
+- **Extended the pipeline**, which processes millions of records, by onboarding ~7 data sources and building ~20 tables and ~10 keys used by Roxie
 - **Diagnosed and fixed production data issues** (broken transformations, data-quality problems, failures caused by upstream data changes)
 - **Implemented new features with automated tests**, tested at three levels to make sure changes didn't break the data consumed by other teams
 - **Co-built a test data tool** that generates realistic test data by anonymizing production data
