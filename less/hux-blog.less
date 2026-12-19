@@ -1102,3 +1102,12 @@ img::-moz-selection {
 .no-scroll {
   overflow-y: hidden;
 }
+
+// Links inside page text (Knowledge, Languages) use the same blue as posts
+.page-text a {
+  color: #337ab7;
+  &:hover,
+  &:focus {
+    color: @brand-primary;
+  }
+}
