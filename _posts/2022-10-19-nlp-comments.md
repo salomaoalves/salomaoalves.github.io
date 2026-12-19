@@ -4,12 +4,7 @@ title:        "NLP on Social Media Comments"
 author:       "Salomao Alves"
 header-style: text
 catalog:      true
-tags:
-    - Python
-    - WebScraping
-    - Flask
-    - NaturalLanguageProcessing
-    - SentimentAnalysis
+tags: [Python, NLP, MachineLearning, WebScraping]
 ---
 
 > In short, given a URL (an Instagram post or a YouTube video), a Flask app scrapes all the comments and applies some NLP to the extracted data (n-grams, TF-IDF and so on), including a Sentiment Analysis. Instead of reading from a URL, you can also upload a file or use a default text already included in the project.
