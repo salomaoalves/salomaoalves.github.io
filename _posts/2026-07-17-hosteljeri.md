@@ -1,15 +1,20 @@
 ---
 layout: post
 title: "Automating Guest Messaging + AI FAQ Bot"
-subtitle: "Beds24, Make.com, ZApi and GPT-4o mini for a real hostel"
+subtitle: "Beds24, Make.com, Z-API and GPT-4o mini for a real hostel"
 date: 2026-07-17
-header-img: "img/raiz-kite-architecture.png"
-tags: [Automation, DataPipeline, LLM, API, Make, ZApi]
+header-style: text   # img/raiz-kite-architecture.png does not exist in the repo; add the image and switch back to `header-img` if wanted
+tags: [Automation, DataPipeline, LLM, API, Make, Z-API]
 ---
 
 > A hostel in Jericoacoara (Brazil) was sending every check-in and check-out message by hand on WhatsApp and answering the same guest questions dozens of times a day. During an on-site work-trade, I designed and shipped an event-driven automation, then built an AI FAQ bot on top of it.
 
+**Raiz Kite Hostel**, Jericoacoara, Brazil · Automation & Data (Volunteer) · Jul 2026
 
+## Results
+
+- **Guest messaging automated in production** with Beds24 webhooks, Make.com and Z-API, saving about **10 hours per week** of manual messaging.
+- **AI FAQ bot built on GPT-4o mini**, chosen after an LLM cost comparison because it was **~8× cheaper** than the alternative (see the [cost analysis](#model-cost-analysis) below).
 
 ## Part 1 — Automated guest messaging (in production)
 
@@ -29,13 +34,14 @@ The registry works as the hostel's **single source of truth**: each booking is c
 - **Missing contacts**: some OTAs don't share guest phone numbers. These bookings are flagged instead of failing silently.
 - **Idempotency**: check-in updates match on booking ID, so re-sent webhooks don't create duplicates.
 
-## Part 2 — AI FAQ bot (in progress)
+
+## Part 2 — AI FAQ bot
 
 **Event flow:** Incoming WhatsApp messages → Make.com → GPT-4o mini (with the hostel FAQ as system prompt) → reply.
 
 ![Logical Flow Blueprint](/img/makeFaqAI-architecture-jerihostel.png)
 
-- A `fromMe = false -- from_guest` filter prevents infinite reply loops.
+- A `fromMe = false` filter (only messages sent by guests) prevents infinite reply loops.
 - Answers are scoped to the FAQ: prices, kite lessons, transfers, house rules.
 
 ### Model cost analysis

@@ -1,39 +1,73 @@
-## Right now
+## Summary
 
-I'm a data engineer and backend developer with ~5 years at **LexisNexis Risk Solutions**, building ETL pipelines and real-time data products for credit risk, fraud and identity verification.
+**Data Engineer \| Data Analyst \| Data Scientist** · Brazil (Remote, UTC-3)
 
-In 2026 I'm taking a *planned sabbatical*: traveling, recharging and working on hands-on projects, like automating reservations and guest messaging for a hostel. My goal is to **return to the data field**, focusing on **data engineering / analytics**.
+Data professional with 4.5 years at **LexisNexis Risk Solutions** building ETL pipelines, data quality monitoring and real-time data APIs for identity, fraud and credit risk on HPCC Systems (a big-data platform similar to Hadoop/Spark). Background in data science and analytics (ML, NLP, statistics, dashboards) with Python, AWS and GCP. Seeking remote roles in data engineering, analytics or data science.
 
-📫 Open to opportunities: [LinkedIn](https://www.linkedin.com/in/salomao-alves) · [GitHub](https://github.com/salomaoalves)
+📫 [Email](mailto:{{ site.email }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.linkedin_username }}/) · [GitHub](https://github.com/{{ site.github_username }}) · [Download CV]({{ '/assets/Salomao_Alves_Resume.pdf' | prepend: site.baseurl }})
 
-# About myself
+## Experience
 
-Hello, my name is Salomão *sɐlʊmˈə̃w*, but you can call me Salomon, that works too. I have a bachelor's degree in Computer Science from the Universidade Federal de Uberlândia *UFU*, in Uberlândia, Brazil, which I finished in July 2021. My main passions are: sports *watching or practicing*, watching movies and anime, reading manga or sci-fi books, learning new things and living the journey we call life.
+### LexisNexis Risk Solutions · Barueri, Brazil (Remote)
 
-I've worked a little in every area of data science. First, as an intern at a freelance company, I worked with machine learning algorithms, NLP, dashboards, exploratory analysis, creating and maintaining ETL pipelines, and data cleaning (using Python, AWS and GCP). That lasted about 5 or 6 months.
+**Software Engineer I – Real-time data APIs (Roxie team)** · Apr 2023 – Jan 2026
 
-Then I graduated and switched companies. For one and a half years, I maintained and built new features for ETL pipelines; later, in the same company, I was transferred to the team that creates product queries, a more development-focused job, all of it done in the ECL language. The company works in risk solutions, creating products like Fraud Score and Identity Verification. It's called LexisNexis.
+- Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud and credit risk, combining multiple data sources, entity linking and analytics scores into a single API response.
+- Acted as the technical bridge between Data, Linking, Analytics and Web/API teams to integrate new products.
+- Built dashboards to monitor data quality, identify missing data patterns, and support data analysis.
 
-Alongside this last job, I focused on gaining knowledge in statistics and mathematics (I took some courses, such as the ones on the Data Science Academy portal, and read several blogs and books). I also improved my knowledge of computing by learning new programming languages, picking up new techniques in languages I already knew and studying some important concepts. You can find more about it in [**Knowledge**](https://salomaoalves.github.io/knowledge/) or [**Computer Languages**](https://salomaoalves.github.io/prog_lang/).
+**Data Engineer I – Thor ETL pipeline** · Jun 2021 – Mar 2023
 
-I'm very good at adapting to uncomfortable situations and environments where I don't have much knowledge and have to work hard, digging and hunting for answers. I enjoy constantly challenging myself by exploring new experiences and pushing my limits in different ways, whether mentally or physically.
+- Extended an ETL pipeline processing hundreds of thousands of records by onboarding ~7 data sources and building ~20 tables and ~10 keys.
+- Diagnosed and fixed production data issues; implemented new features with automated tests.
+- Co-built a tool that generates realistic test data by anonymizing production data.
 
+More details in [Work at LexisNexis Risk Solutions]({% post_url 2026-01-01-lexisnexis %}).
 
-### My Journey
-Now, I would like to talk a little more about my journey up until now. I was born in 1998 in Unaí, a small city close to Brazil's capital, Brasília. Since I was a kid, I've always liked to learn how things are built and how they work, from machines to nature itself, and even how humans behave in certain activities (like rules, history, and so on). In other words, I'm a curious person. I have also always loved math: seeing big equations being developed on a page, following each step, each transformation; for me, there's beauty in that. So, when I discovered programming, I thought I would love it, even though I had no computer background. However, at first, that wasn't the case.
+### NEPPO · Uberlândia, Brazil
 
-I lived in Unaí until I was 15 years old, when I moved to Uberlândia to attend high school in a bigger city. During those years, I had my first contact with programming, taking a 4-week training course or something similar at UFU (which would later become my university). After that first experience, I liked programming, but I decided to focus on studying to get into college, which I did, enrolling in Computer Science in 2017.
+**Data Scientist Intern** · Nov 2020 – Mar 2021
 
-In my first year of college, I learned C and Prolog, and it wasn't great. I had some difficulties at the beginning and almost decided to quit and change my major, but deep down I saw something I might like, so I decided to give it another try. By the middle of the second year, I was loving it. I joined PET (a government program that encourages research and extracurricular activities to complement academic training), and there I met people who gave their energy and time to teach me, turning my passion for programming into something real. I also discovered Python, a language with a more human-friendly syntax, which helped me understand how programming works and how much I enjoy it. Nowadays, when I come across a more complex language, it's not as hard, because in the end it's just an algorithm, a set of steps, just like math.
+- Analyzed large datasets with Python on AWS to extract insights; maintained and tested production systems.
 
-With that, I knew I liked computers and wanted to work with something related, but what? Data Science: the field that brings together mathematics/statistics, computer science/programming and business knowledge. The first I've liked since I was a kid, the second I started to like during college, and the third, if you stop to think about it, is related to human behavior in certain activities, something I enjoy as well. Because of that, since college, I've enjoyed spending time improving my knowledge in these three areas.
+### Lampejjo · Uberlândia, Brazil
 
-During my time in PET, I was able to teach computer topics to younger students, do research in bioinformatics and work with a large group of people (more than 10). I also took part in lectures, meetings and other events, as well as some university games, competing in sports like volleyball and judo, sometimes even helping with the organization. My first internship and a student exchange to Egypt also happened during college.
+**Data Intern** · Jun 2020 – Nov 2020
 
-I finished college in 2021 and already had a job. In 2022, I moved to São Paulo. I had always wanted to know what it was like to live there: since I'm from a small city, I wanted the experience of living in a big one, so I chose the biggest city in South America, and I loved it. But after two years, I was looking for more, so in 2024 I decided to leave São Paulo behind and became a rambler.
+- Built ML models to predict mineral production, web-scraping pipelines on GCP and data visualizations.
 
-I did that because I want to meet more people and see how other societies work, their similarities and especially their differences (I love the latter; it attracts me. I like to get involved in things that are not normal for me: figuring them out, understanding them and seeing them through my own eyes). Since I was working remotely, that was possible, so I put everything I needed in a backpack (I left my important belongings with my parents) and started going wherever the winds told me I should and could go.
+### Raiz Kite Hostel · Jericoacoara, Brazil
 
-After finishing college, I spent almost five years at LexisNexis: first on ETL pipelines, then building real-time data products on the Roxie team. At the end of 2025 I decided to step away for a while, to rest, travel more slowly and get back to what made me choose this field in the first place: **data**.
+**Automation & Data (Volunteer)** · Jul 2026
 
-So 2026 is my sabbatical year. I'm using it to recharge, refresh my stack and build real projects along the way. I'm coming back with a clear intent: to work with data again.
+- Automated guest WhatsApp messaging with Beds24 webhooks, Make.com and Z-API, saving 10 h/week.
+- Built an AI FAQ bot (GPT-4o mini), chosen after an LLM cost comparison (~8× cheaper).
+
+More details in [Automating Guest Messaging + AI FAQ Bot]({% post_url 2026-07-17-hosteljeri %}).
+
+**Earlier:** Sales Consultant at AIESEC Uberlândia (2020); Business Development Intern at Joe13, Alexandria, Egypt (2020).
+
+## Education & Certifications
+
+- **B.Sc. in Computer Science**, Federal University of Uberlândia (UFU), Brazil · Mar 2017 – Jul 2021
+- **Extension Course, Statistics and Optimization for Data Science and Operations Research**, USP (ICMC) · 2025
+- **Certifications:** Mathematics for Machine Learning; Statistical Analysis for Data Science I & II; Neo4j Fundamentals; Neo4j Graph Data Science Fundamentals.
+
+## Skills
+
+- **Languages:** Python, SQL, ECL; familiar with R
+- **Data Engineering:** ETL pipelines, data quality, entity linking, HPCC Systems (Thor, Roxie), REST APIs, webhooks
+- **Analytics & ML:** Statistics, Pandas, NumPy, scikit-learn, NLP, Plotly, Tableau, Qlik, web scraping
+- **Cloud & Tools:** AWS, GCP/BigQuery, MySQL, MongoDB, Neo4j, Make.com, LLM APIs (OpenAI)
+
+You can find my projects on the [home page]({{ '/' | prepend: site.baseurl }}) and my study notes in [**Knowledge**]({{ '/knowledge/' | prepend: site.baseurl }}) and [**Languages**]({{ '/prog_lang/' | prepend: site.baseurl }}).
+
+## Background
+
+I grew up in Unaí, a small city in Minas Gerais, Brazil, and moved to Uberlândia at 15 for high school. There I took a short programming course at UFU, the university where I later studied Computer Science. In college I joined PET, a research and extracurricular program, where I taught computing to younger students and did research in bioinformatics. I have always been curious about how things work, and I love math, which is what drew me to data.
+
+## Spoken languages
+
+- **Portuguese:** native
+- **English:** professional working (B2)
+- **Spanish:** basic

@@ -1,63 +1,24 @@
-[Salomão Alves](https://https://salomaoalves.github.io/)
-================================
+# Salomao Alves — Portfolio
 
-> I never expect this becomes popular.
+Source of [salomaoalves.github.io](https://salomaoalves.github.io/), my personal portfolio: projects, experience and study notes. I'm a Data Engineer | Data Analyst | Data Scientist based in Brazil (remote, UTC-3).
 
-![](http://huangxuan.me/img/blog-desktop.jpg)
+## Run locally
 
-
-[User Manual 👉](_doc/Manual.md)
---------------------------------------------------
-
-### Getting Started
-
-1. You will need [Ruby](https://www.ruby-lang.org/en/) and [Bundler](https://bundler.io/) to use [Jekyll](https://jekyllrb.com/). Following [Using Jekyll with Bundler](https://jekyllrb.com/tutorials/using-jekyll-with-bundler/) to fullfill the enviromental requirement.
-
-2. Installed dependencies in the `Gemfile`:
+You need [Ruby](https://www.ruby-lang.org/en/) and [Bundler](https://bundler.io/).
 
 ```sh
-$ bundle install 
+bundle install
+bundle exec jekyll serve   # http://localhost:4000
 ```
 
-3. Serve the website (`localhost:4000` by default):
+## Structure
 
-```sh
-$ bundle exec jekyll serve  # alternatively, npm start
-```
+- `_posts/`: project write-ups shown on the home page (`hidden: true` keeps a post out of the listing)
+- `_includes/page_text/`: text of the About, Knowledge and Languages pages
+- `_includes/home-hero.html`: summary and contact buttons at the top of the home page
+- `assets/Salomao_Alves_Resume.pdf`: the CV linked from the site
+- `_config.yml`: site title, description and contact links
 
-### Development (Build From Source)
+## Credits
 
-To modify the theme, you will need [Grunt](https://gruntjs.com/). There are numbers of tasks you can find in the `Gruntfile.js`, includes minifing JavaScript, compiling `.less` to `.css`, adding banners to keep the Apache 2.0 license intact, watching for changes, etc. 
-
-Yes, they were inherited and are extremely old-fashioned. There is no modularization and transpilation, etc.
-
-Critical Jekyll-related code are located in `_include/` and `_layouts/`. Most of them are [Liquid](https://github.com/Shopify/liquid/wiki) templates.
-
-This theme uses the default code syntax highlighter of jekyll, [Rouge](http://rouge.jneen.net/), which is compatible with Pygments theme so just pick any pygments theme css (e.g. from [here](http://jwarby.github.io/jekyll-pygments-themes/languages/javascript.html) and replace the content of `highlight.less`.
-
-
-### Interesting to know more? Checkout the [full user manual](_doc/Manual.md)!
-
-
-Other Resources
----------------
-
-Ports
-- [**Hexo**](https://github.com/Kaijun/hexo-theme-huxblog) by @kaijun
-- [**React-SSR**](https://github.com/LucasIcarus/huxpro.github.io/tree/ssr) by @LucasIcarus
-
-[Starter/Boilerplate](https://github.com/huxpro/huxblog-boilerplate)
-- Out of date. Helps wanted for updating it on par with the main repo
-
-Translation
-- [🇨🇳  中文文档（有点过时）](https://github.com/Huxpro/huxpro.github.io/blob/master/_doc/README.zh.md)
-
-
-License
--------
-
-Apache License 2.0.
-Copyright (c) 2015-present Huxpro
-
-Hux Blog is derived from [Clean Blog Jekyll Theme (MIT License)](https://github.com/BlackrockDigital/startbootstrap-clean-blog-jekyll/)
-Copyright (c) 2013-2016 Blackrock Digital LLC.
+Built on the [Hux Blog](https://github.com/Huxpro/huxpro.github.io) Jekyll theme by Huxpro (Apache License 2.0, see `LICENSE`), which is derived from the [Clean Blog Jekyll Theme](https://github.com/BlackrockDigital/startbootstrap-clean-blog-jekyll/) by Blackrock Digital LLC (MIT License).

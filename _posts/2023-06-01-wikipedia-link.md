@@ -1,7 +1,7 @@
 ---
 layout:       post
-title:        "Wikipedia Link"
-author:       "Salomon"
+title:        "Wikipedia Graph Analysis"
+author:       "Salomao Alves"
 header-style: text
 catalog:      true
 tags:
