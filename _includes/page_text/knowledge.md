@@ -4,14 +4,14 @@ The docs are open for comments. If you spot a mistake or have a suggestion, leav
 
 ## Data & AI
 
- - [**Databases**](https://docs.google.com/document/d/1N15zdvKR0HRKpN2-1ssVOD1f-WOhe5q2fL3f_B8tAgc/edit?usp=sharing) — how data is stored matters as much as the data itself: concepts, query languages and how to use some database management systems.
-   - Concepts: Columnar vs Row-Oriented DBs, Data Warehouse/Lake, RDBMS, NoSQL
-   - Query languages: SQL, Cypher
-   - Management systems: MySQL, PostgreSQL, MongoDB, Neo4j
  - [**Data Concepts**](https://docs.google.com/document/d/1KqlPu863sH0eKOfvvY9fGQnhKmYzO8FdjfFtv5jI_MI/edit?usp=sharing) — data topics not covered by the other docs, such as the data science pipeline, data engineering and data formats.
    - Data science pipeline: Obtaining & Preprocessing Data, Exploratory Data Analysis, Interpreting & Modeling Data, Model Deployment and Review
    - Data engineering: ETL, ELT, DataOps
    - Data formats: Wide, Long, Parquet
+ - [**Databases**](https://docs.google.com/document/d/1N15zdvKR0HRKpN2-1ssVOD1f-WOhe5q2fL3f_B8tAgc/edit?usp=sharing) — how data is stored matters as much as the data itself: concepts, query languages and how to use some database management systems.
+   - Concepts: Columnar vs Row-Oriented DBs, Data Warehouse/Lake, RDBMS, NoSQL
+   - Query languages: SQL, Cypher
+   - Management systems: MySQL, PostgreSQL, MongoDB, Neo4j
  - [**Statistics**](https://docs.google.com/document/d/1LGm6v2gzczZt8pEkbRh_W5SvcERKFtT-3Uoz54ILXzA/edit?usp=sharing) — how to look at data and analyze it to extract information and patterns.
    - Concepts: Types of Analysis, Fields, Observational Studies and Experiments
    - Data: Qualitative/Quantitative Variables, Time Series, Association/Correlation
