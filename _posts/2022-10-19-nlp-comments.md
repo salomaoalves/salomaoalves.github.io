@@ -1,6 +1,6 @@
 ---
 layout:       post
-title:        "NLP Social Media Comments"
+title:        "NLP on Social Media Comments"
 author:       "Salomao Alves"
 header-style: text
 catalog:      true

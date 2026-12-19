@@ -1,6 +1,6 @@
 ---
 layout:       post
-title:        "Wikipedia Link"
+title:        "Wikipedia Graph Analysis"
 author:       "Salomao Alves"
 header-style: text
 catalog:      true

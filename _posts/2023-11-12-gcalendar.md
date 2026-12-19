@@ -1,6 +1,6 @@
 ---
 layout:       post
-title:        "Google Calendar"
+title:        "Google Calendar Analytics"
 author:       "Salomao Alves"
 header-style: text
 catalog:      true
