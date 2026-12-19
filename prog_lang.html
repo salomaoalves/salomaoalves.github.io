@@ -6,6 +6,8 @@ header-img: "img/prog_lang.jpeg"
 header-mask: 0.3
 ---
 
-{% capture page_lang %}{% include page_text/language.md %}{% endcapture %}
-{{ page_lang | markdownify }}
+<div class="page-text">
+    {% capture page_lang %}{% include page_text/language.md %}{% endcapture %}
+    {{ page_lang | markdownify }}
+</div>
 
