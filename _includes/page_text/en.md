@@ -6,10 +6,6 @@ Data professional with 4.5 years at **LexisNexis Risk Solutions** building ETL p
 
 📫 [Email](mailto:{{ site.email }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.linkedin_username }}/) · [GitHub](https://github.com/{{ site.github_username }}) · [Download CV]({{ '/assets/Salomao_Alves_Resume.pdf' | prepend: site.baseurl }})
 
-## Background
-
-I grew up in Unaí, a small city in Minas Gerais, Brazil, and moved to Uberlândia at 15 for high school. There I took a short programming course at UFU, the university where I later studied Computer Science. In college I joined PET, a research and extracurricular program, where I taught computing to younger students and did research in bioinformatics. I have always been curious about how things work, and I love math, which is what drew me to data.
-
 ## Experience
 
 **Software Engineer I – Real-time data APIs (Roxie team)** · LexisNexis Risk Solutions · Apr 2023 – Jan 2026\
@@ -28,6 +24,10 @@ Built ML models, web-scraping pipelines on GCP and data visualizations.
 Automated guest WhatsApp messaging, saving 10 h/week, and built an AI FAQ bot. [Read more →]({% post_url 2026-07-17-hosteljeri %})
 
 Full details in my [CV]({{ '/assets/Salomao_Alves_Resume.pdf' | prepend: site.baseurl }}) and on [LinkedIn](https://www.linkedin.com/in/{{ site.linkedin_username }}/).
+
+## Background
+
+I grew up in Unaí, a small city in Minas Gerais, Brazil, and moved to Uberlândia at 15 for high school. There I took a short programming course at UFU, the university where I later studied Computer Science. In college I joined PET, a research and extracurricular program, where I taught computing to younger students and did research in bioinformatics. I have always been curious about how things work, and I love math, which is what drew me to data.
 
 ## Education & Certifications
 
