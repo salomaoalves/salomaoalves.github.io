@@ -9,7 +9,7 @@ tags: [Automation, DataPipeline, LLM, API, Make, Z-API]
 
 > A hostel in Jericoacoara (Brazil) was sending every check-in and check-out message by hand on WhatsApp and answering the same guest questions dozens of times a day. During an on-site work-trade, I designed and shipped an event-driven automation, then built an AI FAQ bot on top of it.
 
-**Raiz Kite Hostel**, Jericoacoara, Brazil · Automation & Data (Volunteer) · Jun 2026 – Jul 2026
+**Raiz Kite Hostel**, Jericoacoara, Brazil · Automation & Data (Volunteer) · Jul 2026
 
 ## Results
 

@@ -38,7 +38,7 @@ More details in [Work at LexisNexis Risk Solutions]({% post_url 2026-01-01-lexis
 
 ### Raiz Kite Hostel · Jericoacoara, Brazil
 
-**Automation & Data (Volunteer)** · Jun 2026 – Jul 2026
+**Automation & Data (Volunteer)** · Jul 2026
 
 - Automated guest WhatsApp messaging with Beds24 webhooks, Make.com and Z-API, saving 10 h/week.
 - Built an AI FAQ bot (GPT-4o mini), chosen after an LLM cost comparison (~8× cheaper).
