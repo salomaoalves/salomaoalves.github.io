@@ -1742,5 +1742,5 @@ img::-moz-selection {
   margin-bottom: 8px;
 }
 .language-text p:has(> a:first-child + br) {
-  margin: 14px 0;
+  margin: 8px 0;
 }
