@@ -43,7 +43,7 @@ More details in [Work at LexisNexis Risk Solutions]({% post_url 2026-01-01-lexis
 - Automated guest WhatsApp messaging with Beds24 webhooks, Make.com and Z-API, saving 10 h/week.
 - Built an AI FAQ bot (GPT-4o mini), chosen after an LLM cost comparison (~8× cheaper).
 
-More details in [Automating Guest Messaging + AI FAQ Bot]({% post_url 2026-06-01-hosteljeri %}).
+More details in [Automating Guest Messaging + AI FAQ Bot]({% post_url 2026-07-17-hosteljeri %}).
 
 **Earlier:** Sales Consultant at AIESEC Uberlândia (2020); Business Development Intern at Joe13, Alexandria, Egypt (2020).
 
