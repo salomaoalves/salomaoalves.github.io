@@ -9,12 +9,12 @@ tags: [Automation, DataEngineering, LLM, APIs]
 
 > A hostel in Jericoacoara (Brazil) was sending every check-in and check-out message by hand on WhatsApp and answering the same guest questions dozens of times a day. During an on-site work-trade, I designed and shipped an event-driven automation, then built an AI FAQ bot on top of it.
 
-**Raiz Kite Hostel**, Jericoacoara, Brazil · Automation & Data (Volunteer) · Jul 2026
+**Raiz Kite Cabana**, Jericoacoara, Brazil · Automation & Data (Volunteer) · Jul 2026
 
 ## Results
 
 - **Guest messaging automated in production** with Beds24 webhooks, Make.com and Z-API, saving about **10 hours per week** of manual messaging.
-- **AI FAQ bot built on GPT-4o mini**, chosen after an LLM cost comparison because it was **~8× cheaper** than the alternative (see the [cost analysis](#model-cost-analysis) below).
+- **AI FAQ bot built on GPT-4o mini**, chosen after an LLM cost comparison because it was **~7.5× cheaper than Claude Haiku 4.5** (see the [cost analysis](#model-cost-analysis) below).
 
 ## Part 1 — Automated guest messaging (in production)
 
@@ -53,7 +53,7 @@ The registry works as the hostel's **single source of truth**: each booking is c
 
 *Typical FAQ exchange: ~250 input + ~60 output tokens.
 
-For short, scoped answers, the cheaper model was good enough, at roughly 8× lower cost.
+For short, scoped answers, the cheaper model was good enough: ~7.5× cheaper than Claude Haiku 4.5.
 
 ### WhatsApp provider evaluation
 
