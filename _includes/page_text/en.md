@@ -12,44 +12,22 @@ I grew up in Unaí, a small city in Minas Gerais, Brazil, and moved to Uberlând
 
 ## Experience
 
-### LexisNexis Risk Solutions · Barueri, Brazil (Remote)
+**Software Engineer I – Real-time data APIs (Roxie team)** · LexisNexis Risk Solutions · Apr 2023 – Jan 2026\
+Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud and credit risk, and built data quality dashboards. [Read more →]({% post_url 2026-01-01-lexisnexis %})
 
-**Software Engineer I – Real-time data APIs (Roxie team)** · Apr 2023 – Jan 2026
+**Data Engineer I – Thor ETL pipeline** · LexisNexis Risk Solutions · Jun 2021 – Mar 2023\
+Extended an ETL pipeline processing hundreds of thousands of records, onboarding ~7 data sources. [Read more →]({% post_url 2026-01-01-lexisnexis %})
 
-- Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud and credit risk, combining multiple data sources, entity linking and analytics scores into a single API response.
-- Acted as the technical bridge between Data, Linking, Analytics and Web/API teams to integrate new products.
-- Built dashboards to monitor data quality, identify missing data patterns, and support data analysis.
+**Data Scientist Intern** · NEPPO · Nov 2020 – Mar 2021\
+Analyzed large datasets with Python on AWS.
 
-**Data Engineer I – Thor ETL pipeline** · Jun 2021 – Mar 2023
+**Data Intern** · Lampejjo · Jun 2020 – Nov 2020\
+Built ML models, web-scraping pipelines on GCP and data visualizations.
 
-- Extended an ETL pipeline processing hundreds of thousands of records by onboarding ~7 data sources and building ~20 tables and ~10 keys.
-- Diagnosed and fixed production data issues; implemented new features with automated tests.
-- Co-built a tool that generates realistic test data by anonymizing production data.
+**Automation & Data (Volunteer)** · Raiz Kite Hostel · Jul 2026\
+Automated guest WhatsApp messaging, saving 10 h/week, and built an AI FAQ bot. [Read more →]({% post_url 2026-07-17-hosteljeri %})
 
-More details in [Work at LexisNexis Risk Solutions]({% post_url 2026-01-01-lexisnexis %}).
-
-### NEPPO · Uberlândia, Brazil
-
-**Data Scientist Intern** · Nov 2020 – Mar 2021
-
-- Analyzed large datasets with Python on AWS to extract insights; maintained and tested production systems.
-
-### Lampejjo · Uberlândia, Brazil
-
-**Data Intern** · Jun 2020 – Nov 2020
-
-- Built ML models to predict mineral production, web-scraping pipelines on GCP and data visualizations.
-
-### Raiz Kite Hostel · Jericoacoara, Brazil
-
-**Automation & Data (Volunteer)** · Jul 2026
-
-- Automated guest WhatsApp messaging with Beds24 webhooks, Make.com and Z-API, saving 10 h/week.
-- Built an AI FAQ bot (GPT-4o mini), chosen after an LLM cost comparison (~8× cheaper).
-
-More details in [Automating Guest Messaging + AI FAQ Bot]({% post_url 2026-07-17-hosteljeri %}).
-
-**Earlier:** Sales Consultant at AIESEC Uberlândia (2020); Business Development Intern at Joe13, Alexandria, Egypt (2020).
+Full details in my [CV]({{ '/assets/Salomao_Alves_Resume.pdf' | prepend: site.baseurl }}) and on [LinkedIn](https://www.linkedin.com/in/{{ site.linkedin_username }}/).
 
 ## Education & Certifications
 
