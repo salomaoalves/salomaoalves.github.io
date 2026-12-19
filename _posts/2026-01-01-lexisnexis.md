@@ -38,7 +38,7 @@ I worked on an ETL pipeline running on Thor that ingests, cleans and standardize
 
 On the Roxie team I worked at the point where all the data work becomes a product: the queries customers call in real time.
 
-- **Delivered ~5 real-time Roxie queries end-to-end** for identity verification, fraud and credit risk, used by financial institutions and other enterprise clients. Each one combined multiple data sources, entity-linking results and analytics scores into a single API response, from ECL implementation through testing to production
+- **Delivered ~5 real-time Roxie queries end-to-end** for identity verification, fraud and credit risk. Each one combined multiple data sources, entity-linking results and analytics scores into a single API response, from ECL implementation through testing to production
 - **Acted as the technical bridge** between the teams involved in integrating a new product: *Data* (the pipelines feeding the indexes), *Linking* (entity resolution, which determines that different records refer to the same person), *Analytics* (models and scores) and *Web/API* (the service layer exposing queries as APIs)
 - **Built data quality dashboards**: wrote custom Roxie queries to monitor data quality, identify missing data patterns and support data analysis, and turned the results into dashboards used by other teams
 - **Fixed production bugs** across this multi-team chain, which meant tracing a problem through data, linking, query and API layers
