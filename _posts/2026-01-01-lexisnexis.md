@@ -7,7 +7,7 @@ header-style: text   # img/hpcc-architecture.png does not exist in the repo; add
 tags: [DataEngineering, ETL, DataQuality, APIs]
 ---
 
-> For over four years (June 2021 to January 2026) I worked remotely for **LexisNexis Risk Solutions** (Barueri, Brazil), a company whose products in credit risk, fraud prevention and identity verification depend on processing billions of public and proprietary records. I spent almost two years as a **Data Engineer I** on a Thor ETL pipeline, then nearly three years as a **Software Engineer I** on the **Roxie** team, delivering real-time data APIs.
+> For 4+ years (June 2021 to January 2026) I worked remotely for **LexisNexis Risk Solutions** (Barueri, Brazil), a company whose products in credit risk, fraud prevention and identity verification depend on processing billions of public and proprietary records. I spent 1 year and 10 months as a **Data Engineer I** on a Thor ETL pipeline, then 2 years and 10 months as a **Software Engineer I** on the **Roxie** team, delivering real-time data APIs.
 
 ## The platform: HPCC Systems and ECL
 
