@@ -1720,3 +1720,24 @@ img::-moz-selection {
 .page-text a:focus {
   color: #0085a1;
 }
+.knowledge-text p {
+  margin: 0 0 16px;
+}
+.knowledge-text h2 {
+  margin: 48px 0 16px;
+}
+.knowledge-text > ul {
+  margin: 20px 0 0;
+}
+.knowledge-text > ul > li {
+  margin-bottom: 22px;
+}
+.knowledge-text > ul > li > ul {
+  margin-top: 8px;
+}
+.knowledge-text > ul > li > ul > li {
+  margin-bottom: 4px;
+}
+.knowledge-text > ul:last-child > li {
+  margin-bottom: 8px;
+}
