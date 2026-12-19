@@ -28,3 +28,13 @@ The docs are open for comments. If you spot a mistake or have a suggestion, leav
    - Sampling -- Proportions -- Hypothesis Testing -- Statistical Tests -- Multivariate Analysis
    - Cases: Marketing Analysis
 
+
+## Beyond data
+
+Topics I studied out of curiosity. My degree is in Computer Science, but I enjoy learning about other fields too.
+
+ - [**GDocs Curiosity**](https://docs.google.com/document/d/1qjjeoNa5ZzHHhmhOjQYl6yK9BATA9oVHT_KUQO_zkuw/edit?usp=sharing) fun and random topics, chosen only because I found them interesting.
+ - [**GDocs Biology**](https://docs.google.com/document/d/1aH-GYlbdnjTWsGwu4Z-d6S37l9xAeT4FUoEpt6kXHh8/edit?usp=sharing) living things, which can be a great source of inspiration for code.
+ - [**GDocs Chemistry**](https://docs.google.com/document/d/1cMLBFiNFg6igFbHgXbLzSI1KharJda6pj78IPF9Jljc/edit?usp=sharing) what things are made of and their properties.
+ - [**GDocs Geography**](https://docs.google.com/document/d/1mKCoENCC5d_yj8BV3tQtgdGBqXnYxxqhrsILttgCJwE/edit?usp=sharing) some say it's not a real science; I disagree: it's useful and can be fun.
+ - [**GDocs Physics**](https://docs.google.com/document/d/1Y8rosRFmUUZ64JlOO8K2bPCHh10ew5nA2pcILCWdGuk/edit?usp=sharing) how things interact with and influence each other.
