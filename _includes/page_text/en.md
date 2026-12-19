@@ -4,7 +4,7 @@ I'm a **Data Engineer and Backend Software Engineer** with 4.5 years at **LexisN
 
 I'm based in Brazil (UTC-3) and open to **remote data roles**: data engineering, analytics and data science.
 
-📫 [Email](mailto:{{ site.email }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.linkedin_username }}) · [GitHub](https://github.com/{{ site.github_username }}) · [Download CV]({{ '/assets/Salomao_Alves_Resume.pdf' | prepend: site.baseurl }})
+📫 [Email](mailto:{{ site.email }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.linkedin_username }}/) · [GitHub](https://github.com/{{ site.github_username }}) · [Download CV]({{ '/assets/Salomao_Alves_Resume.pdf' | prepend: site.baseurl }})
 
 ## Experience
 
