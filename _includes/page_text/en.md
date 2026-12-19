@@ -20,7 +20,7 @@ Analyzed large datasets with Python on AWS.
 **Data Intern** · Lampejjo · Jun 2020 – Nov 2020\
 Built ML models, web-scraping pipelines on GCP and data visualizations.
 
-**Automation & Data (Volunteer)** · Raiz Kite Hostel · Jul 2026\
+**Automation & Data (Volunteer)** · Raiz Kite Cabana · Jul 2026\
 Automated guest WhatsApp messaging, saving 10 h/week, and built an AI FAQ bot. [Read more →]({% post_url 2026-07-17-hosteljeri %})
 
 Full details in my [CV]({{ '/assets/Salomao_Alves_Resume.pdf' | prepend: site.baseurl }}) and on [LinkedIn](https://www.linkedin.com/in/{{ site.linkedin_username }}/).
