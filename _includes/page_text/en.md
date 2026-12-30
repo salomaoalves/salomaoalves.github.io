@@ -8,11 +8,8 @@ Data professional with 4+ years at **LexisNexis Risk Solutions** building ETL pi
 
 ## Experience
 
-**Career Break** · Remote · Feb 2026 – Present\
-Travel and automation projects, including the Raiz Kite Cabana work below.
-
 **Software Engineer I – Roxie Team** · LexisNexis Risk Solutions · Apr 2023 – Jan 2026\
-Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud and credit risk, and built data quality dashboards. [Read more →]({% post_url 2026-01-01-lexisnexis %})
+Delivered ~5 real-time Roxie queries end-to-end for identity verification, fraud and credit risk, and built data quality dashboards and automated HTML email reports with ECL and Python. [Read more →]({% post_url 2026-01-01-lexisnexis %})
 
 **Data Engineer I – Thor ETL pipeline** · LexisNexis Risk Solutions · Jun 2021 – Mar 2023\
 Extended an ETL pipeline processing millions of records, onboarding ~7 data sources. [Read more →]({% post_url 2026-01-01-lexisnexis %})
@@ -36,7 +33,21 @@ I grew up in Unaí, a small city in Minas Gerais, Brazil, and moved to Uberlând
 
 - **B.Sc. in Computer Science**, Federal University of Uberlândia (UFU), Brazil · Mar 2017 – Jul 2021
 - **Extension Course, Statistics and Optimization for Data Science and Operations Research**, University of São Paulo (USP-ICMC) · 2025
-- **Certifications:** Mathematics for Machine Learning; Statistical Analysis for Data Science I & II; Neo4j Fundamentals; Neo4j Graph Data Science Fundamentals.
+- **PET Computer Science** (Tutorial Education Program; scholarship holder from Sep 2018), UFU · Apr 2018 – Dec 2020
+- **Data Scientist Program**, Data Science Academy · 432 h · 2021. Machine learning, Python and Spark, Hadoop, R with Azure ML, business analytics, dashboards
+- **Statistical Analysis for Data Scientists Program**, Data Science Academy · 220 h · 2022. Mathematics for machine learning, statistical analysis I & II
+- **Neo4j:** Neo4j Fundamentals; Graph Data Science Fundamentals
+
+## Teaching
+
+I taught five short courses (77 hours) at UFU between 2018 and 2020:
+
+- **Python** · 24 h (2018) and 15 h (2020, VII FACOM TechWeek)
+- **HTML, CSS and JavaScript** · 18 h (2019)
+- **Pre-Calculus** · 14 h (2019)
+- **Git and GitHub** · 6 h (2018, V FACOM TechWeek)
+
+I also coordinated the V FACOM TechWeek (2018) and helped organize the VII edition (2020).
 
 ## Skills
 
