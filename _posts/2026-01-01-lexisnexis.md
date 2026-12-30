@@ -32,6 +32,7 @@ I worked on an ETL pipeline running on Thor that ingests, cleans and standardize
 - **Extended the pipeline**, which processes millions of records, by onboarding ~7 data sources and building ~20 tables and ~10 keys used by Roxie
 - **Diagnosed and fixed production data issues** (broken transformations, data-quality problems, failures caused by upstream data changes)
 - **Implemented new features with automated tests**, tested at three levels to make sure changes didn't break the data consumed by other teams
+- **Wrote Python scripts for CI/CD**
 - **Co-built a test data tool** that generates realistic test data by anonymizing production data
 
 ## Phase 2 — Software Engineer I, real-time data APIs, Roxie team (Apr 2023 – Jan 2026)
@@ -41,6 +42,7 @@ On the Roxie team I worked at the point where all the data work becomes a produc
 - **Delivered ~5 real-time Roxie queries end-to-end** for identity verification, fraud and credit risk. Each one combined multiple data sources, entity-linking results and analytics scores into a single API response, from ECL implementation through testing to production
 - **Acted as the technical bridge** between the teams involved in integrating a new product: *Data* (the pipelines feeding the indexes), *Linking* (entity resolution, which determines that different records refer to the same person), *Analytics* (models and scores) and *Web/API* (the service layer exposing queries as APIs)
 - **Built data quality dashboards**: wrote custom Roxie queries to monitor data quality, identify missing data patterns and support data analysis, and turned the results into dashboards used by other teams
+- **Automated HTML email reports** on data quality and analysis, with charts generated in Python
 - **Fixed production bugs** across this multi-team chain, which meant tracing a problem through data, linking, query and API layers
 - **Wrote tests** for queries and integrations using anonymized/masked data
 
