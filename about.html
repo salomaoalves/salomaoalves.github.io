@@ -6,6 +6,13 @@ header-img: "img/about_me.jpg"
 header-mask: 0.3
 ---
 
+<style>
+    /* Tighter spacing in the Teaching section only */
+    #teaching + p { margin-bottom: 10px; }
+    #teaching + p + ul { margin-bottom: 15px; }
+    #teaching + p + ul + p { margin-top: 15px; }
+</style>
+
 <div class="post-container">
     {% capture about_en %}{% include page_text/en.md %}{% endcapture %}
     {{ about_en | markdownify }}
