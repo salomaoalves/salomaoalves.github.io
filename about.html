@@ -6,6 +6,22 @@ header-img: "img/about_me.jpg"
 header-mask: 0.3
 ---
 
+<style>
+    /* Tighter spacing in the Teaching section only */
+    #teaching + p { margin-bottom: 10px; }
+    #teaching + p + ul { margin-bottom: 15px; }
+    #teaching + p + ul + p { margin-top: 15px; }
+
+    /* Keep the arrow on the same line as "Read more" */
+    .post-container a[href*="/lexisnexis/"],
+    .post-container a[href*="/hosteljeri/"] { white-space: nowrap; }
+    /* Slightly wider first two Experience items, so the link fits on the text line */
+    @media (min-width: 1200px) {
+        #experience + p,
+        #experience + p + p { margin-right: -20px; }
+    }
+</style>
+
 <div class="post-container">
     {% capture about_en %}{% include page_text/en.md %}{% endcapture %}
     {{ about_en | markdownify }}
